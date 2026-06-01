@@ -49,26 +49,26 @@ function createBrick() {
   const brick = new THREE.Group();
 
   const red = new THREE.MeshStandardMaterial({
-    color: '#d82121',
+    color: '#00a7a5',
     roughness: 0.44,
     metalness: 0.02,
   });
 
   const darkRed = new THREE.MeshStandardMaterial({
-    color: '#a91414',
+    color: '#007171',
     roughness: 0.5,
     metalness: 0.01,
   });
 
   const recess = new THREE.MeshStandardMaterial({
-    color: '#5d0808',
+    color: '#003c3d',
     roughness: 0.62,
     metalness: 0,
     side: THREE.DoubleSide,
   });
 
   const socketBase = new THREE.MeshStandardMaterial({
-    color: '#3b0303',
+    color: '#00292a',
     roughness: 0.7,
     metalness: 0,
   });
